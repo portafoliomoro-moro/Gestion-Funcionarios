@@ -50,7 +50,7 @@ La clase `Funcionario` representa la estructura del funcionario:
 - Atributos del funcionario  
 - Constructores para:
   - Buscar / eliminar (solo ID)
-  - Crear (titulo, autor…)
+  - Crear (datos)
   - Modificar (ID + datos)
 - Métodos `get` y `set`
 - Métodos sobrescritos:
