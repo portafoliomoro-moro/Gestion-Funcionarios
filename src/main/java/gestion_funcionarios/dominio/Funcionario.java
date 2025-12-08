@@ -1,6 +1,5 @@
 package gestion_funcionarios.dominio;
 
-import java.time.LocalDate;
 import java.util.Objects;
 
 public class Funcionario {
@@ -12,17 +11,16 @@ public class Funcionario {
     private String cargo;
     private String telefono;
     private String correo;
-    private LocalDate fecha;
 
-    public Funcionario(){}
+    public Funcionario() {
+    }
 
-    public Funcionario(int id_funcionario){
+    public Funcionario(int id_funcionario) {
         this.id_funcionario = id_funcionario;
     }
 
     public Funcionario(String tipo_documento, String numero_documento, String nombres,
-                       String apellidos, String cargo, String telefono, String correo,
-                       LocalDate fecha){
+                       String apellidos, String cargo, String telefono, String correo) {
         this.tipo_documento = tipo_documento;
         this.numero_documento = numero_documento;
         this.nombres = nombres;
@@ -30,13 +28,11 @@ public class Funcionario {
         this.cargo = cargo;
         this.telefono = telefono;
         this.correo = correo;
-        this.fecha = fecha;
     }
 
     public Funcionario(int id_funcionario, String tipo_documento, String numero_documento, String nombres,
-                       String apellidos, String cargo, String telefono, String correo,
-                       LocalDate fecha) {
-        this(tipo_documento, numero_documento, nombres, apellidos, cargo, telefono, correo, fecha);
+                       String apellidos, String cargo, String telefono, String correo) {
+        this(tipo_documento, numero_documento, nombres, apellidos, cargo, telefono, correo);
         this.id_funcionario = id_funcionario;
     }
 
@@ -104,14 +100,6 @@ public class Funcionario {
         this.correo = correo;
     }
 
-    public LocalDate getFecha() {
-        return fecha;
-    }
-
-    public void setFecha(LocalDate fecha) {
-        this.fecha = fecha;
-    }
-
     @Override
     public String toString() {
         return "Funcionario{" +
@@ -123,7 +111,6 @@ public class Funcionario {
                 ", cargo='" + cargo + '\'' +
                 ", telefono='" + telefono + '\'' +
                 ", correo='" + correo + '\'' +
-                ", fecha=" + fecha +
                 '}';
     }
 
@@ -132,11 +119,11 @@ public class Funcionario {
         if (this == o) return true;
         if (o == null || getClass() != o.getClass()) return false;
         Funcionario that = (Funcionario) o;
-        return id_funcionario == that.id_funcionario && Objects.equals(tipo_documento, that.tipo_documento) && Objects.equals(numero_documento, that.numero_documento) && Objects.equals(nombres, that.nombres) && Objects.equals(apellidos, that.apellidos) && Objects.equals(cargo, that.cargo) && Objects.equals(telefono, that.telefono) && Objects.equals(correo, that.correo) && Objects.equals(fecha, that.fecha);
+        return id_funcionario == that.id_funcionario && Objects.equals(tipo_documento, that.tipo_documento) && Objects.equals(numero_documento, that.numero_documento) && Objects.equals(nombres, that.nombres) && Objects.equals(apellidos, that.apellidos) && Objects.equals(cargo, that.cargo) && Objects.equals(telefono, that.telefono) && Objects.equals(correo, that.correo);
     }
 
     @Override
     public int hashCode() {
-        return Objects.hash(id_funcionario, tipo_documento, numero_documento, nombres, apellidos, cargo, telefono, correo, fecha);
+        return Objects.hash(id_funcionario, tipo_documento, numero_documento, nombres, apellidos, cargo, telefono, correo);
     }
 }
